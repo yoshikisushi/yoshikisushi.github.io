@@ -38,6 +38,8 @@ section{padding:84px 0}
 .btn-aka:hover{background:var(--aka-dark)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55);backdrop-filter:blur(4px)}
 .btn-outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-wa{background:#25d366;color:#063f2e}
+.btn-wa:hover{background:#1fb857}
 /* nav */
 nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(20,18,15,.82);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
 .nav-in{max-width:1180px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:26px}
@@ -176,6 +178,7 @@ footer a{color:#f0c9c2}
 .mobile-bar a{flex:1;text-align:center;min-height:52px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:900;text-decoration:none}
 .mobile-bar .call{background:#fff;color:var(--dark)}
 .mobile-bar .book{background:var(--aka);color:#fff}
+.mobile-bar .wa{background:#25d366;color:#063f2e}
 @media(max-width:760px){.mobile-bar{display:flex}section{padding:60px 0}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.btn,.gal img{transition:none}}
 </style>
@@ -211,6 +214,7 @@ footer a{color:#f0c9c2}
     <div class="hero-ctas">
       <a class="btn btn-aka" href="#reservar" data-en="Book a table">Reservar mesa</a>
       <a class="btn btn-ghost" href="#menu" data-en="See the menu">Ver o menu</a>
+      <a class="btn btn-wa" href="https://wa.me/351920796633" target="_blank" rel="noopener" data-en="💬 WhatsApp">💬 WhatsApp</a>
     </div>
     <div class="hero-bar">
       <span class="item"><span class="stars" aria-hidden="true">★★★★★</span><span data-en="4.6 on Google · ~397 reviews">4,6 no Google · ~397 avaliações</span></span>
@@ -393,9 +397,10 @@ footer a{color:#f0c9c2}
       <div class="sec-head" style="margin-bottom:10px">
         <p class="kicker" data-en="Reservations">Reservas</p>
         <h2 data-en="Book your table">Reserve a sua mesa</h2>
-        <p data-en="Fill in the details and we'll prepare your reservation request — then call us or copy the message to send. Your table is confirmed once we reply.">Preencha os dados e preparamos o seu pedido de reserva — depois ligue-nos ou copie a mensagem para enviar. A mesa fica confirmada quando respondermos.</p>
+        <p data-en="Fill in the details and we'll prepare your reservation request — then send it to us on WhatsApp at +351 920 796 633. Your table is confirmed once we reply.">Preencha os dados e preparamos o seu pedido de reserva — depois envie-nos por WhatsApp para +351 920 796 633. A mesa fica confirmada quando respondermos.</p>
       </div>
       <div class="contact-card">
+        <a href="https://wa.me/351920796633" target="_blank" rel="noopener"><span class="ic">💬</span><span>WhatsApp +351 920 796 633<br><span class="small" data-en="Book a table or order — message us anytime">Reserve mesa ou faça o seu pedido — envie mensagem</span></span></a>
         <a href="tel:+351265105996"><span class="ic">📞</span><span>+351 265 105 996<br><span class="small" data-en="Tue–Sun · 12:00–15:00 & 19:00–22:30">Ter–Dom · 12:00–15:00 e 19:00–22:30</span></span></a>
         <a href="#contactos"><span class="ic">📍</span><span>R. Dr. António Joaquim Granjo 22<br><span class="small">2900-232 Setúbal</span></span></a>
         <a href="#takeaway"><span class="ic">🥡</span><span data-en="Takeaway & delivery">Takeaway e entrega<br><span class="small" data-en="Order by phone or on delivery platforms">Peça por telefone ou nas plataformas de entrega</span></span></a>
@@ -440,8 +445,9 @@ footer a{color:#f0c9c2}
       </div>
       <div class="msg-out" id="msg-out" aria-live="polite"></div>
       <div class="form-actions" id="msg-actions" style="display:none;margin-top:14px">
+        <a class="btn btn-wa" id="wa-send" href="https://wa.me/351920796633" target="_blank" rel="noopener" data-en="💬 Send on WhatsApp">💬 Enviar por WhatsApp</a>
         <button type="button" class="btn btn-outline" id="copy-btn" data-en="Copy message">Copiar mensagem</button>
-        <a class="btn btn-aka" href="tel:+351265105996" data-en="Call to confirm">Ligar para confirmar</a>
+        <a class="btn btn-outline" href="tel:+351265105996" data-en="Call to confirm">Ligar para confirmar</a>
       </div>
       <p class="small" style="margin-top:16px" data-en="This prepares a request — it doesn't book the table by itself. We confirm every reservation personally. Closed Mondays.">Isto prepara um pedido — não reserva a mesa por si só. Confirmamos cada reserva pessoalmente. Encerrado às segundas.</p>
     </form>
@@ -455,7 +461,8 @@ footer a{color:#f0c9c2}
       <h2 style="font-size:clamp(2rem,4.5vw,3rem);margin:10px 0 14px" data-en="Yoshiki at home">Yoshiki em casa</h2>
       <p style="color:var(--muted)" data-en="Combinados Kampai, Haru and Natsu, poke bowls and yakisoba travel well. Order by phone for pickup, or find us on the delivery platforms in Setúbal.">Os combinados Kampai, Haru e Natsu, as poke bowls e o yakisoba viajam bem. Peça por telefone para levantar, ou encontre-nos nas plataformas de entrega em Setúbal.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
-        <a class="btn btn-aka" href="tel:+351265105996" data-en="Order by phone">Pedir por telefone</a>
+        <a class="btn btn-wa" href="https://wa.me/351920796633?text=Ol%C3%A1%20Yoshiki%20Sushi!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" data-en="💬 Order on WhatsApp">💬 Pedir por WhatsApp</a>
+        <a class="btn btn-outline" href="tel:+351265105996" data-en="Order by phone">Pedir por telefone</a>
         <a class="btn btn-outline" href="#menu" data-en="See combinados">Ver combinados</a>
       </div>
     </div>
@@ -470,7 +477,7 @@ footer a{color:#f0c9c2}
       <h2 data-en="Good questions">Boas perguntas</h2>
     </div>
     <details><summary data-en="Do I need to book?">Preciso de reservar?</summary>
-      <p data-en="Strongly recommended, especially at dinner and on weekends — the dining room is small and fills quickly. Call +351 265 105 996 or prepare a request above.">Fortemente recomendado, sobretudo ao jantar e ao fim de semana — a sala é pequena e enche depressa. Ligue +351 265 105 996 ou prepare um pedido acima.</p></details>
+      <p data-en="Strongly recommended, especially at dinner and on weekends — the dining room is small and fills quickly. Message us on WhatsApp at +351 920 796 633, call +351 265 105 996, or prepare a request above.">Fortemente recomendado, sobretudo ao jantar e ao fim de semana — a sala é pequena e enche depressa. Envie mensagem por WhatsApp para +351 920 796 633, ligue +351 265 105 996 ou prepare um pedido acima.</p></details>
     <details><summary data-en="How does the rodízio work?">Como funciona o rodízio?</summary>
       <p data-en="It's chef's choice, not a buffet: tell us your tastes and restrictions, and the kitchen sends rounds of fresh pieces — nigiri, maki, uramaki and hot pieces — until you're full. You can ask to repeat favourites.">É à escolha do chef, não é buffet: diga-nos os seus gostos e restrições e a cozinha envia rondas de peças frescas — nigiri, maki, uramaki e peças quentes — até ficar satisfeito. Pode pedir para repetir favoritos.</p></details>
     <details><summary data-en="Do you have gluten-free options?">Têm opções sem glúten?</summary>
@@ -489,7 +496,7 @@ footer a{color:#f0c9c2}
     <div>
       <h3>Yoshiki Sushi <span style="color:#e8b4ac;font-size:.9rem;letter-spacing:.3em">よしき</span></h3>
       <p data-en="Fresh sushi and chef's-choice rodízio in Setúbal, with gluten-free and vegan options.">Sushi fresco e rodízio à escolha do chef em Setúbal, com opções sem glúten e veganas.</p>
-      <p><a href="tel:+351265105996">+351 265 105 996</a></p>
+      <p><a href="tel:+351265105996">+351 265 105 996</a><br><a href="https://wa.me/351920796633" target="_blank" rel="noopener">WhatsApp +351 920 796 633</a></p>
     </div>
     <div>
       <h3 data-en="Visit us">Visite-nos</h3>
@@ -508,7 +515,8 @@ footer a{color:#f0c9c2}
 
 <div class="mobile-bar">
   <a class="call" href="tel:+351265105996" data-en="📞 Call">📞 Ligar</a>
-  <a class="book" href="#reservar" data-en="Book a table">Reservar mesa</a>
+  <a class="wa" href="https://wa.me/351920796633" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a class="book" href="#reservar" data-en="Book">Reservar</a>
 </div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotografia">
@@ -616,6 +624,7 @@ footer a{color:#f0c9c2}
     lines.push(lang==='en'?'Please confirm if possible. Thank you!':'Podem confirmar, por favor? Obrigado!');
     var out=document.getElementById('msg-out');
     out.textContent=lines.join('\n'); out.classList.add('show');
+    document.getElementById('wa-send').href='https://wa.me/351920796633?text='+encodeURIComponent(lines.join('\n'));
     document.getElementById('msg-actions').style.display='flex';
     out.scrollIntoView({behavior:'smooth',block:'nearest'});
   });
