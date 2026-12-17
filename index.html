@@ -212,6 +212,14 @@ footer a{color:#f0c9c2}
 .hours{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .hours li{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:8px}
 .hours li.today{color:#fff;font-weight:800}
+.legal{margin-top:52px;border-top:1px solid rgba(255,255,255,.12);padding-top:36px;display:grid;gap:20px;font-size:1.06rem;color:#e8dfca}
+.legal p{margin:0}
+.legal a{color:#e8dfca;text-decoration:none;border-bottom:1px solid rgba(232,223,202,.35);padding-bottom:2px}
+.legal a:hover{color:#fff;border-bottom-color:#f0c98a}
+.legal .legal-tagline{color:#f5eedd;font-weight:600}
+.ig-btn{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:12px 22px;border:1.5px solid rgba(240,201,138,.65);border-radius:999px;color:#f5eedd!important;text-decoration:none;font-weight:700;min-height:48px}
+.ig-btn:hover{background:rgba(191,33,21,.85);border-color:#f0c98a}
+.ig-btn svg{width:20px;height:20px;flex:none}
 /* floating WhatsApp (Akami style) + mobile bar */
 .wa-float{position:fixed;right:26px;bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;padding:17px 28px;border-radius:999px;box-shadow:0 16px 36px rgba(0,0,0,.28)}
 .wa-float:hover{background:#0d743d}
@@ -265,6 +273,7 @@ footer a{color:#f0c9c2}
       <span class="chip"><span class="dot" id="open-dot"></span><span id="open-status">…</span></span>
       <span class="chip">⭐ <span data-en="4.6 on Google · ~397 reviews">4,6 no Google · ~397 avaliações</span></span>
       <a class="chip" href="tel:+351265105996">265 105 996</a>
+      <a class="chip" href="https://www.instagram.com/yoshiki_sushi" target="_blank" rel="noopener" aria-label="Instagram @yoshiki_sushi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@yoshiki_sushi</a>
     </div>
   </div>
 </header>
@@ -508,6 +517,7 @@ footer a{color:#f0c9c2}
         <a href="https://wa.me/351920796633" target="_blank" rel="noopener"><span class="ic">💬</span><span>WhatsApp +351 920 796 633<br><span class="small" data-en="Book a table or order — message us anytime">Reserve mesa ou faça o seu pedido — envie mensagem</span></span></a>
         <a href="tel:+351265105996"><span class="ic">📞</span><span>+351 265 105 996<br><span class="small" data-en="Tue–Sun · 12:00–15:00 & 19:00–22:30">Ter–Dom · 12:00–15:00 e 19:00–22:30</span></span></a>
         <a href="#contactos"><span class="ic">📍</span><span>R. Dr. António Joaquim Granjo 22<br><span class="small">2900-232 Setúbal</span></span></a>
+        <a href="https://www.instagram.com/yoshiki_sushi" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="vertical-align:-4px"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></span><span>Instagram @yoshiki_sushi<br><span class="small" data-en="Fresh pieces, the room and daily specials">Peças frescas, a sala e os especiais do dia</span></span></a>
       </div>
     </div>
     <form id="res-form" novalidate>
@@ -607,15 +617,20 @@ footer a{color:#f0c9c2}
     <div>
       <h3 data-en="Visit us">Visite-nos</h3>
       <p>R. Dr. António Joaquim Granjo 22<br>2900-232 Setúbal</p>
-      <p data-en="Follow us: @yoshiki_sushi on Instagram">Siga-nos: @yoshiki_sushi no Instagram</p>
+      <a class="ig-btn" href="https://www.instagram.com/yoshiki_sushi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span data-en="Follow us · @yoshiki_sushi">Siga-nos · @yoshiki_sushi</span></a>
     </div>
     <div>
       <h3 data-en="Opening hours">Horário</h3>
       <ul class="hours" id="hours-list"></ul>
     </div>
   </div>
-  <div class="wrap" style="margin-top:44px;border-top:1px solid rgba(255,255,255,.12);padding-top:20px">
-    <p class="small" style="color:#9a8d76" data-en="© Yoshiki Sushi, Setúbal. Prices from the delivery menu; dine-in prices may differ.">© Yoshiki Sushi, Setúbal. Preços do menu de entrega; na sala podem diferir.</p>
+  <div class="wrap legal">
+    <p class="legal-tagline" data-en="Fresh sushi in Setúbal · Gluten-free · Vegan · Rodízio">Sushi fresco em Setúbal · Sem glúten · Vegan · Rodízio</p>
+    <p><a href="https://www.livroreclamacoes.pt/" target="_blank" rel="noopener" data-en="Electronic Complaints Book">Livro de Reclamações Eletrónico</a></p>
+    <p><a href="https://www.consumidor.gov.pt/" target="_blank" rel="noopener" data-en="Alternative Consumer Dispute Resolution">Resolução Alternativa de Litígios de Consumo</a></p>
+    <p data-en="All prices include VAT at the legal rate in force.">Todos os preços incluem IVA à taxa legal em vigor.</p>
+    <p data-en="© 2026 Yoshiki Sushi Setúbal. All rights reserved.">© 2026 Yoshiki Sushi Setúbal. Todos os direitos reservados.</p>
+    <p class="small" style="color:#9a8d76" data-en="Menu prices shown are from the delivery menu; dine-in prices may differ.">Os preços do menu indicados são do menu de entrega; na sala podem diferir.</p>
   </div>
 </footer>
 
